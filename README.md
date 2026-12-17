@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I am a Class 10 Science student from Bangladesh �
 ### 🚀 About Me
 - 🔭 **Currently working on:** Improving my web development skills and building helpful browser-based apps.
 - 🌱 **Currently learning:** Advanced JavaScript, API integration, and preparing for my upcoming SSC exams.
-- 🎯 **Future Goal:** Pursuing a Bachelor's degree in **Computer Engineering** in Italy 🇮🇹 and a Master's in Germany 🇩🇪.
+- 🎯 **Future Goal:** Pursuing a Bachelor's degree in **Computer Science / Engineering** abroad to build impactful software solutions.
 - 💡 **Philosophy:** I believe technology should be simple, fast, privacy-focused, and accessible to everyone.
 
 ---
