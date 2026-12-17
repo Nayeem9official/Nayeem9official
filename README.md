@@ -17,9 +17,8 @@ Welcome to my GitHub profile! I am a Class 10 Science student from Bangladesh �
 #### 🌍 [Global Translator Pro MAX](https://github.com/Nayeem9official/world-translator-pro-lite)
 An all-in-one, lightweight, browser-based language super app supporting 20+ languages with real-time translation, voice tools, client-side OCR (Image to Text), PDF text extraction, and offline vocabulary learning.
 - **Live Demo (Netlify):** [world-translator-pro-lite.netlify.app](https://world-translator-pro-lite.netlify.app/)
-- **Live Demo (GitHub Pages):** https://github.com/Nayeem9official/world-translator-pro-lite
----
-
+- **Source Code (GitHub):** https://nayeem9official.github.io/world-translator-pro-lite/
+- 
 ### 🛠 Tech Stack & Tools
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript (ES6+)
 - **Features & APIs:** Client-Side OCR (Tesseract.js), PDF Parsing (PDF.js), Web Speech API, PWA (Service Workers)
