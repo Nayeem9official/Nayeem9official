@@ -27,8 +27,7 @@ An all-in-one, lightweight, browser-based language super app supporting 20+ lang
 
 ---
 
-### 📊 GitHub Stats
-![Nayeem's GitHub stats](https://vercel.app)
+**N4YEEM**
 
 ---
 
