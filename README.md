@@ -27,6 +27,7 @@ A cloud-synced PWA built for a real poultry wholesale business. Handles daily pu
 An all-in-one, lightweight, browser-based language super app supporting 100+ languages with real-time translation, voice tools, client-side OCR (Image to Text), PDF text extraction, and offline vocabulary learning.
 
 - **Live Demo (Netlify):** https://world-translator-pro-lite.netlify.app/
+- **Live Demo (Github):** https://nayeem9official.github.io/world-translator-pro-lite/
 - **Live Demo (GitHub Pages):** https://github.com/Nayeem9official/world-translator-pro-lite
 - 
 - #### 🎓 SchoolHub — Student Study Toolkit
