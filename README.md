@@ -1,70 +1,64 @@
-# Hi there, I'm Nayeem (N4YEEM) 👋
+# Hi there, I'm Nayeem (N4YEEM)
 
-Welcome to my GitHub profile! I am a **Class 10 Science student from Bangladesh 🇧🇩** with a strong passion for web development, problem-solving, and building useful tools that help people in their daily lives.
-
----
-
-### 🚀 About Me
-
-- 🔭 **Currently working on:** Building real-world Progressive Web Apps (PWAs) for local businesses
-- 🌱 **Currently learning:** Advanced JavaScript, Firebase (Auth + Firestore), and preparing for my upcoming SSC exams
-- 🎯 **Future Goal:** Pursuing a Bachelor's degree in **Computer Science / Engineering** abroad to build impactful software solutions
-- 💡 **Philosophy:** I believe technology should be simple, fast, privacy-focused, and accessible to everyone
+A passionate **Class 10 Science student from Bangladesh** focused on building practical web tools, offline-ready applications, and clean user interfaces.
 
 ---
 
-### 🌟 Featured Projects
+### About Me
 
-#### 🐔 Moniria Enterprise — Poultry Business Management System
-
-A cloud-synced PWA built for a real poultry wholesale business. Handles daily purchases/sales, customer due ledger, expense tracking, automated 50/50 partnership profit splitting, and WhatsApp receipts.
-
-- **Live Demo:** https://nayeem9official.github.io/moniria-enterprise/
-- **GitHub:** https://github.com/Nayeem9official/moniria-enterprise
-
-#### 🌍 Global Translator Pro MAX
-
-An all-in-one, lightweight, browser-based language super app supporting 100+ languages with real-time translation, voice tools, client-side OCR (Image to Text), PDF text extraction, and offline vocabulary learning.
-
-- **Live Demo (Netlify):** https://world-translator-pro-lite.netlify.app/
-- **Live Demo (Github):** https://nayeem9official.github.io/world-translator-pro-lite/
-- **Live Demo (GitHub Pages):** https://github.com/Nayeem9official/world-translator-pro-lite
-- 
-- #### 🎓 SchoolHub — Student Study Toolkit
-
-A browser-based student toolkit with Pomodoro timer, notes & homework tracker, weekly class routine, GPA calculator, unit converter, and quick text tools.
-
-- **Live Demo:** https://nayeem9official.github.io/SchoolHub/
-- **GitHub:** https://github.com/Nayeem9official/SchoolHub
+- **Current Focus:** Developing lightweight Progressive Web Apps (PWAs) for everyday productivity and local commerce.
+- **Learning Path:** Mastering modern JavaScript (ES6+), Firebase cloud architecture, and preparing for my SSC board examinations.
+- **Academic Vision:** Aiming to pursue a Bachelor's degree in **Computer Science / Engineering** in Italy to build scalable software solutions.
+- **Core Mindset:** I believe great software should be fast, accessible on any device, and solve real-world problems without unnecessary complexity.
 
 ---
 
-### 🛠 Tech Stack & Tools
+### Featured Projects
 
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript (ES6+)
-- **Backend & Cloud:** Firebase Authentication, Cloud Firestore
-- **Features & APIs:** Client-Side OCR (Tesseract.js), PDF Parsing (PDF.js), Web Speech API
-- **PWA:** Service Workers, Web App Manifest, Offline Caching
-- **Hosting & Version Control:** Git, GitHub, GitHub Pages, Netlify
+#### 1. NYM STORE — Modern E-Commerce Storefront
+A responsive online shopping platform featuring category filtering, dynamic cart and wishlist persistence, variant selection, and an integrated admin dashboard.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/nym-store/)
+- **Repository:** [View Code](https://github.nayeem9official/nym-store)
+
+#### 2. NYM TECH — Digital Agency & Service Portfolio
+A bilingual (English & Bengali) digital agency website showcasing web services, transparent packages, workflow stages, and client inquiry tools.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/nym-tech/)
+- **Repository:** [View Code](https://github.nayeem9official/nym-tech)
+
+#### 3. Moniria Enterprise — Business Ledger & Inventory PWA
+A cloud-synced management system tailored for wholesale operations, handling daily transactions, customer credit records, expense logs, and automated profit sharing.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/moniria-enterprise/)
+- **Repository:** [View Code](https://github.nayeem9official/moniria-enterprise)
+
+#### 4. Global Translator Pro MAX — Multi-Language Utility Suite
+A browser-based language assistant offering instant multi-language translation, speech synthesis, image text extraction (OCR), and document text parsing.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/world-translator-pro-lite/)
+- **Repository:** [View Code](https://github.nayeem9official/world-translator-pro-lite)
+
+#### 5. Business Khata Demo — Digital Bookkeeping Tool
+A simplified accounting web app designed for small shop owners to record daily sales, track customer dues, and manage cash flow digitally.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/business-khata-demo/)
+- **Repository:** [View Code](https://github.nayeem9official/business-khata-demo)
+
+#### 6. SchoolHub — Academic Productivity Toolkit
+An all-in-one study companion built for students, combining a focus timer, task planner, class schedule manager, GPA calculator, and unit converters.
+- **Live Preview:** [Visit Site](https://nayeem9official.github.io/SchoolHub/)
+- **Repository:** [View Code](https://github.nayeem9official/SchoolHub)
 
 ---
 
-### 📌 What I'm Building
+### Technologies & Tools
 
-- 🔧 Tools that solve real, local problems
-- ☁️ Offline-first PWAs with cloud sync
-- 🌐 Language & accessibility tools
-- 📚 Learning-focused apps
-
----
-
-### 📫 Let's Connect
-
-- 🌐 Portfolio: [GitHub Pages](https://nayeem9official.github.io/)
-- 💼 Projects: [moniria-enterprise](https://github.com/Nayeem9official/moniria-enterprise), [world-translator-pro-lite](https://github.com/Nayeem9official/world-translator-pro-lite)
+- **Core Web:** HTML5, CSS3, Responsive Grid/Flexbox, Vanilla JavaScript (ES6+)
+- **Backend & Storage:** Firebase Authentication, Cloud Firestore, Browser LocalStorage
+- **Web Capabilities:** Progressive Web Apps (Service Workers, Web Manifest), Web Speech API, Client-Side OCR & PDF Processing
+- **Workflow & Deployment:** Git, GitHub, GitHub Pages, Netlify
 
 ---
 
-**N4YEEM**
+### Connect With Me
 
-*"Building small things today to solve big problems tomorrow."* ✨
+- **Agency & Portfolio:** [NYM TECH](https://nayeem9official.github.io/nym-tech/)
+- **Email:** `nymtech.official@gmail.com`
+
+*"Consistent small steps today lead to impactful engineering tomorrow."*
