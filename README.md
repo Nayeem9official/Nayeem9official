@@ -8,7 +8,7 @@ A passionate **Class 10 Science student from Bangladesh** focused on building pr
 
 - **Current Focus:** Developing lightweight Progressive Web Apps (PWAs) for everyday productivity and local commerce.
 - **Learning Path:** Mastering modern JavaScript (ES6+), Firebase cloud architecture, and preparing for my SSC board examinations.
-- **Academic Vision:** Aiming to pursue a Bachelor's degree in **Computer Science / Engineering** in Italy to build scalable software solutions.
+- **Academic Vision:** Aiming to pursue a Bachelor's degree in **Computer Science / Engineering** to build scalable software solutions.
 - **Core Mindset:** I believe great software should be fast, accessible on any device, and solve real-world problems without unnecessary complexity.
 
 ---
